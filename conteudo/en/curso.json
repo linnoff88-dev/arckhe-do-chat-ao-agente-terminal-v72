@@ -1,23 +1,23 @@
 {
   "id": "do-chat-ao-agente-terminal-v72",
   "lang": "en",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
   "nome": "From chat to terminal",
   "sub": "Step 1 of the From chat to agent program",
   "volta": {
     "t": "Overview: From chat to agent",
-    "href": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
   },
   "lado_card": {
     "rot": "Command cheat sheet",
     "t": "All the commands, in order",
     "texto": "The whole sequence, from the terminal to a live page, to keep open while you work.",
     "link": "Open the OSWork cheat sheet",
-    "href": "https://linnoff88-dev.github.io/
-    "href_en": "https://linnoff88-dev.github.io/
-    "href_es": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
+    "href_en": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
+    "href_es": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
   },
-  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning format v7.2 · <a href=\"https://linnoff88-dev.github.io/ of the From chat to agent program</a> · <a href=\"https://eventos.ARCKHÉ.pro/oswork/\">eventos.ARCKHÉ.pro/oswork</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a> · <a href=\"https://www.ARCKHÉ AI/cursos/324-do-chat-ao-agente-degrau-1-o-terminal-pasta-regras-segredos-git-e-vps/\">Full page for this course on ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning format v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ of the From chat to agent program</a> · <a href=\"https://eventos.ARCKHÉ.pro/oswork/\">eventos.ARCKHÉ.pro/oswork</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a> · <a href=\"https://www.ARCKHÉ AI/cursos/324-do-chat-ao-agente-degrau-1-o-terminal-pasta-regras-segredos-git-e-vps/\">Full page for this course on ARCKHÉ AI</a>",
   "videos": {
     "seq1-oswork": {
       "titulo": "From chat to terminal",
@@ -25,15 +25,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq1-oswork-16x9.mp4",
       "vtt": "assets/vtt/seq1-oswork.vtt",
       "poster": "assets/img/seq1-oswork.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/seq1-oswork-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
         },
         "es": {
           "vtt": "assets/vtt/seq1-oswork-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
         }
       }
     },
@@ -43,19 +43,19 @@
       "mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9.mp4",
       "vtt": "assets/vtt/oswork-terminal.vtt",
       "poster": "assets/img/oswork-terminal.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
       "idiomas": {
         "en": {
           "mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.mp4",
           "vtt": "assets/vtt/oswork-terminal-en.vtt",
           "duracao": "5 min 41 s",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
         },
         "es": {
           "mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-es.mp4",
           "vtt": "assets/vtt/oswork-terminal-es.vtt",
           "duracao": "6 min 43 s",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
         }
       }
     },
@@ -65,15 +65,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4",
       "vtt": "assets/vtt/jornada-ia.vtt",
       "poster": "assets/img/jornada-ia.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/jornada-ia-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
         },
         "es": {
           "vtt": "assets/vtt/jornada-ia-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
         }
       }
     }
@@ -85,7 +85,7 @@
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "Back to the program overview",
-      "href": "https://linnoff88-dev.github.io/
+      "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
     },
     "capa_alt": "A laptop with the terminal open next to a notebook with a hand-drawn folder tree.",
     "numeros": [

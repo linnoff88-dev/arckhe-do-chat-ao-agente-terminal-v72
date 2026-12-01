@@ -302,10 +302,10 @@
       "tipo": "links",
       "titulo": "Próximos passos",
       "links": [
-        {"t": "Voltar à visêo geral: Do chat ao agente (degraus 2, 3 e 4)", "href": "https://linnoff88-dev.github.io/ "icone": "camadas"},
-        {"t": "Vídeo: OSWork na prática, comando por comando", "href": "https://linnoff88-dev.github.io/ "icone": "video"},
-        {"t": "OSWork Quick: cola de comandos", "href": "https://linnoff88-dev.github.io/ "icone": "lista"},
-        {"t": "OSWork v6.2: o curso completo em 49 aulas", "href": "https://linnoff88-dev.github.io/ "icone": "terminal"},
+        {"t": "Voltar à visêo geral: Do chat ao agente (degraus 2, 3 e 4)", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "icone": "camadas"},
+        {"t": "Vídeo: OSWork na prática, comando por comando", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "icone": "video"},
+        {"t": "OSWork Quick: cola de comandos", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "icone": "lista"},
+        {"t": "OSWork v6.2: o curso completo em 49 aulas", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "icone": "terminal"},
         {"t": "Área OSWork no Eventos", "href": "https://eventos.ARCKHÉ.pro/oswork/", "icone": "seta"}
       ]
     }

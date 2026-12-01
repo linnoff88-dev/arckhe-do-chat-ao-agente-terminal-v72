@@ -1,21 +1,21 @@
 {
   "id": "do-chat-ao-agente-terminal-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
   "nome": "Do chat para o terminal",
   "sub": "Degrau 1 da formaçêo Do chat ao agente",
   "volta": {
     "t": "Visêo geral: Do chat ao agente",
-    "href": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
   },
   "lado_card": {
     "rot": "Cola de comandos",
     "t": "Todos os comandos, na ordem",
     "texto": "A sequência inteira do terminal à página no ar, para deixar aberta enquanto você faz.",
     "link": "Abrir a cola do OSWork",
-    "href": "https://linnoff88-dev.github.io/ "href_en": "https://linnoff88-dev.github.io/ "href_es": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "href_en": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "href_es": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/ geral da formaçêo Do chat ao agente</a> · <a href=\"https://eventos.ARCKHÉ.pro/oswork/\">eventos.ARCKHÉ.pro/oswork</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a> · <a href=\"https://www.ARCKHÉ AI/cursos/324-do-chat-ao-agente-degrau-1-o-terminal-pasta-regras-segredos-git-e-vps/\">Ficha completa deste curso no ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ geral da formaçêo Do chat ao agente</a> · <a href=\"https://eventos.ARCKHÉ.pro/oswork/\">eventos.ARCKHÉ.pro/oswork</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a> · <a href=\"https://www.ARCKHÉ AI/cursos/324-do-chat-ao-agente-degrau-1-o-terminal-pasta-regras-segredos-git-e-vps/\">Ficha completa deste curso no ARCKHÉ AI</a>",
   "videos": {
     "seq1-oswork": {
       "titulo": "Do chat para o terminal",
@@ -23,7 +23,7 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq1-oswork-16x9.mp4",
       "vtt": "assets/vtt/seq1-oswork.vtt",
       "poster": "assets/img/seq1-oswork.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"vtt": "assets/vtt/seq1-oswork-en.vtt", "pagina": "https://linnoff88-dev.github.io/ "es": {"vtt": "assets/vtt/seq1-oswork-es.vtt", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "idiomas": {"en": {"vtt": "assets/vtt/seq1-oswork-en.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "es": {"vtt": "assets/vtt/seq1-oswork-es.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
     },
     "oswork-terminal": {
       "titulo": "O gestor que domina o terminal: OSWork comando por comando",
@@ -31,7 +31,7 @@
       "mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9.mp4",
       "vtt": "assets/vtt/oswork-terminal.vtt",
       "poster": "assets/img/oswork-terminal.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.mp4", "vtt": "assets/vtt/oswork-terminal-en.vtt", "duracao": "5 min 41 s", "pagina": "https://linnoff88-dev.github.io/ "es": {"mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-es.mp4", "vtt": "assets/vtt/oswork-terminal-es.vtt", "duracao": "6 min 43 s", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "idiomas": {"en": {"mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.mp4", "vtt": "assets/vtt/oswork-terminal-en.vtt", "duracao": "5 min 41 s", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "es": {"mp4": "https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-es.mp4", "vtt": "assets/vtt/oswork-terminal-es.vtt", "duracao": "6 min 43 s", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
     },
     "jornada-ia": {
       "titulo": "Do chat ao agente: a visêo geral",
@@ -39,7 +39,7 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4",
       "vtt": "assets/vtt/jornada-ia.vtt",
       "poster": "assets/img/jornada-ia.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"vtt": "assets/vtt/jornada-ia-en.vtt", "pagina": "https://linnoff88-dev.github.io/ "es": {"vtt": "assets/vtt/jornada-ia-es.vtt", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "idiomas": {"en": {"vtt": "assets/vtt/jornada-ia-en.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ "es": {"vtt": "assets/vtt/jornada-ia-es.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
     }
   },
   "inicio": {
@@ -49,7 +49,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Voltar à visêo geral da formaçêo",
-      "href": "https://linnoff88-dev.github.io/
+      "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
     },
     "capa_alt": "Notebook com o terminal aberto ao lado de um caderno com a árvore de pastas desenhada à mêo.",
     "numeros": [

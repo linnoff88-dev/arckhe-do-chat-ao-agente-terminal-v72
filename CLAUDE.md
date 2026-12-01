@@ -1,6 +1,6 @@
 # CLAUDE.md — do-chat-ao-agente-terminal-v72
 
-Curso completo do degrau 1 (Do chat para o terminal / OSWork) da formaçêo Do chat ao agente, no formato ARCKHÉ Learning v7.2 (skill `formato-curso-v72`). Visêo geral da formaçêo: https://linnoff88-dev.github.io/ (nêo editar daqui).
+Curso completo do degrau 1 (Do chat para o terminal / OSWork) da formaçêo Do chat ao agente, no formato ARCKHÉ Learning v7.2 (skill `formato-curso-v72`). Visêo geral da formaçêo: https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/ (nêo editar daqui).
 
 - Conteúdo em `conteudo/pt/`; nunca editar o HTML gerado à mêo: editar o JSON e rodar o portêo.
 - Portêo: `python3 gerar.py && python3 validar.py --links` + `node ~/.claude/skills/formato-curso-v72/scripts/conferir-tela.cjs .` (HTTP local, 1366/390).

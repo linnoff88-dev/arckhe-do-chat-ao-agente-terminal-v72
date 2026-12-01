@@ -1,29 +1,25 @@
-# Do chat para o terminal ê¢â¬â curso (ARCKHê Learning v7.2)
+[![arckhe-do-chat-ao-agente-terminal-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Do chat para o terminal — curso (ARCKHÉ AI Learning v7.2)
 
+Curso completo do **degrau 1** da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/do-chat-ao-agente-v72/): do terminal vazio ao agente (Claude Code ou Codex) trabalhando numa pasta sua, com AGENTS.md, segredos fora do texto, Git para desfazer, página no GitHub Pages e o mesmo projeto numa VPS.
 
-Curso completo do **degrau 1** da formaêÂ§êÂ£o [Do chat ao agente](https://linnoff88-dev.github.io/ do terminal vazio ao agente (Claude Code ou Codex) trabalhando numa pasta sua, com AGENTS.md, segredos fora do texto, Git para desfazer, pêÂ¡gina no GitHub Pages e o mesmo projeto numa VPS.
+**Abrir o curso:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
 
-**Abrir o curso:** https://linnoff88-dev.github.io/
+**English:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/en/ · **Español:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/es/
 
-**English:** https://linnoff88-dev.github.io/ êÂ· **EspaêÂ±ol:** https://linnoff88-dev.github.io/
-
-| Aula | O que vocêÂª sai fazendo |
+| Aula | O que você sai fazendo |
 |---|---|
-| 1. O terminal comeêÂ§a dizendo onde vocêÂª estêÂ¡ | abrir o cmd e andar pelas pastas com seis comandos |
+| 1. O terminal começa dizendo onde você está | abrir o cmd e andar pelas pastas com seis comandos |
 | 2. Instalar da fonte oficial e entrar com a sua conta | Git, gh, Node e o agente instalados e conferidos |
-| 3. A pasta êÂ© o contexto | êÂ¡rvore projetos/config, README e AGENTS.md em Markdown |
-| 4. Primeiro o agente lêÂª, depois ele muda | tarefa com escopo, conferêÂªncia e correêÂ§êÂ£o |
-| 5. Segredo nêÂ£o entra no texto | .env, .env.example e .gitignore antes do 1êÂº commit |
-| 6. Git: a rede de seguranêÂ§a | status, diff, commit, restore e revert |
-| 7. AGENTS.md, Skills e memêÂ³ria | regras conferêÂ­veis e a falha que vira regra |
-| 8. PêÂ¡gina no ar e o mesmo projeto numa VPS | SSH, gh, GitHub Pages, git clone/pull e plano com datas |
+| 3. A pasta é o contexto | árvore projetos/config, README e AGENTS.md em Markdown |
+| 4. Primeiro o agente lê, depois ele muda | tarefa com escopo, conferência e correção |
+| 5. Segredo não entra no texto | .env, .env.example e .gitignore antes do 1º commit |
+| 6. Git: a rede de segurança | status, diff, commit, restore e revert |
+| 7. AGENTS.md, Skills e memória | regras conferíveis e a falha que vira regra |
+| 8. Página no ar e o mesmo projeto numa VPS | SSH, gh, GitHub Pages, git clone/pull e plano com datas |
 
-DidêÂ¡tica v7: objetivo em uma linha, diagrama clicêÂ¡vel primeiro, texto curto, **terminal de ensaio** (simulaêÂ§êÂ£o com missêÂµes, sem rodar nada no seu computador), modelos com botêÂ£o copiar, prêÂ¡tica com "pronto quando" e teste com resposta comentada.
+Didática v7: objetivo em uma linha, diagrama clicável primeiro, texto curto, **terminal de ensaio** (simulação com missões, sem rodar nada no seu computador), modelos com botão copiar, prática com "pronto quando" e teste com resposta comentada.
 
 ## Como funciona
 
@@ -33,21 +29,14 @@ python3 validar.py --links && python3 validar.py --lang en && python3 validar.py
 node ~/.claude/skills/formato-curso-v72/scripts/conferir-tela.cjs .
 ```
 
-`conteudo/pt/` (JSON) ê¢â â `gerar.py` ê¢â â `index.html` e `aulas/<slug>/index.html`. HTML estêÂ¡tico, sem build e sem backend; o progresso fica sêÂ³ no navegador de quem estuda.
+`conteudo/pt/` (JSON) → `gerar.py` → `index.html` e `aulas/<slug>/index.html`. HTML estático, sem build e sem backend; o progresso fica só no navegador de quem estuda.
 
-Fontes do conteêÂºdo: [OSWork v6.2](https://linnoff88-dev.github.io/ [OSWork Quick](https://linnoff88-dev.github.io/ [exercêÂ­cios do degrau 1](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/01-oswork.md) e a [êÂ¡rea OSWork](https://eventos.ARCKHê.pro/oswork/). VêÂ­deos jêÂ¡ publicados: sêÂ©rie jornada-agentes (`video-v2.0.0`) e [OSWork comando por comando](https://linnoff88-dev.github.io/
+Fontes do conteúdo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/oswork-v62/), [OSWork Quick](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/oswork-quick/), [exercícios do degrau 1](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/01-oswork.md) e a [área OSWork](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/oswork/). Vídeos já publicados: série jornada-agentes (`video-v2.0.0`) e [OSWork comando por comando](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/oswork-terminal/videos/).
 
-ConteêÂºdo aberto e gratuito êÂ· [ARCKHê AI](https://ARCKHê AI)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72)
 
-## Mais no ARCKHê AI
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/324-do-chat-ao-agente-degrau-1-o-terminal-pasta-regras-segredos-git-e-vps/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/cursos/324-do-chat-ao-agente-degrau-1-o-terminal-pasta-regras-segredos-git-e-vps/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/cursos/)
