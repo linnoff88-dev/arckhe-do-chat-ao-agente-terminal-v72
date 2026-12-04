@@ -132,14 +132,14 @@
           ],
           "exemplo": {
             "rot": "In the file",
-            "texto": "# Feira de ciências  ## Materiais  - algodêo e um copo"
+            "texto": "# Feira de ciências  ## Materiais  - algodão e um copo"
           }
         },
         {
           "titulo": "README",
           "sub": "For whoever arrives later",
           "texto": [
-            "It says what the project is for and how to check the result. Five sections: Propê³sito, Leia primeiro, Organizaê§êo, Como verificar and Estado atual.",
+            "It says what the project is for and how to check the result. Five sections: Propê³sito, Leia primeiro, Organizaê§ão, Como verificar and Estado atual.",
             "Don't know a field yet? Write \"a definir\". An honest open field is worth more than template text nobody checked."
           ],
           "exemplo": {

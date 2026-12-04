@@ -5,7 +5,7 @@
   "titulo_curto": "A pasta do agente",
   "menu": "Pasta",
   "minutos": 16,
-  "lead": "Quando tudo fica numa pasta sê³, a IA lê material que nêo tem nada a ver com o pedido e você nêo sabe de onde veio cada frase. Uma pasta por assunto, com um arquivo para pessoas e outro para o agente, resolve isso antes do primeiro pedido.",
+  "lead": "Quando tudo fica numa pasta sê³, a IA lê material que não tem nada a ver com o pedido e você não sabe de onde veio cada frase. Uma pasta por assunto, com um arquivo para pessoas e outro para o agente, resolve isso antes do primeiro pedido.",
   "objetivo": "montar a árvore projetos/config e a pasta do projeto com entradas, saê­das, README.md e AGENTS.md em Markdown.",
   "hero_alt": "Gaveteiro de aê§o aberto com pastas suspensas etiquetadas e um notebook ao fundo.",
   "competencias": ["estruturar-pasta-agente", "escrever-markdown", "separar-entradas-saidas"],
@@ -40,7 +40,7 @@
           "titulo": "meu-primeiro-agente",
           "sub": "Um contexto, um assunto",
           "itens": [{"icone": "arquivo", "t": "README.md", "sub": "para pessoas"}, {"icone": "arquivo", "t": "AGENTS.md", "sub": "para o agente"}, {"icone": "pasta", "t": "entradas / saidas"}],
-          "detalhe": "Entradas é o que a IA lê; saê­das é o que ela produz, para você revisar. Separadas, dá para conferir uma contra a outra. Nêo misture aqui material de outro cliente ou de outra turma.",
+          "detalhe": "Entradas é o que a IA lê; saê­das é o que ela produz, para você revisar. Separadas, dá para conferir uma contra a outra. Não misture aqui material de outro cliente ou de outra turma.",
           "forte": true
         },
         {
@@ -48,7 +48,7 @@
           "titulo": "Agente",
           "sub": "Aberto dentro do projeto",
           "itens": [{"icone": "lupa", "t": "Lê o AGENTS.md"}, {"icone": "arquivo", "t": "Escreve em saidas"}],
-          "detalhe": "O agente procura o AGENTS.md sozinho ao comeê§ar. O resto ele lê quando você aponta: a IA nêo abre cada arquivo da pasta por conta prê³pria."
+          "detalhe": "O agente procura o AGENTS.md sozinho ao comeê§ar. O resto ele lê quando você aponta: a IA não abre cada arquivo da pasta por conta prê³pria."
         }
       ],
       "legenda": "Nomes curtos, sem espaê§o e sem acento: meu-primeiro-agente, entradas, saidas.",
@@ -68,16 +68,16 @@
           "sub": "#, ## e -",
           "texto": [
             "O <code>#</code> no comeê§o da linha faz tê­tulo, <code>##</code> faz subtê­tulo e o hê­fen faz item de lista. O arquivo termina em <code>.md</code> e abre em qualquer editor de texto.",
-            "Continua sendo texto: quem lê entende a estrutura mesmo sem formataê§êo."
+            "Continua sendo texto: quem lê entende a estrutura mesmo sem formataê§ão."
           ],
-          "exemplo": {"rot": "No arquivo", "texto": "# Feira de ciências  ## Materiais  - algodêo e um copo"}
+          "exemplo": {"rot": "No arquivo", "texto": "# Feira de ciências  ## Materiais  - algodão e um copo"}
         },
         {
           "titulo": "README",
           "sub": "Para quem chega depois",
           "texto": [
-            "Diz para que serve o projeto e como conferir o resultado. Cinco seê§êµes: Propê³sito, Leia primeiro, Organizaê§êo, Como verificar e Estado atual.",
-            "Ainda nêo sabe um campo? Escreva \"a definir\". Campo honesto em aberto vale mais que texto de modelo que ninguém conferiu."
+            "Diz para que serve o projeto e como conferir o resultado. Cinco seê§êµes: Propê³sito, Leia primeiro, Organizaê§ão, Como verificar e Estado atual.",
+            "Ainda não sabe um campo? Escreva \"a definir\". Campo honesto em aberto vale mais que texto de modelo que ninguém conferiu."
           ],
           "exemplo": {"rot": "Como verificar", "texto": "Todo grupo inscrito aparece na lista final."}
         },
@@ -85,7 +85,7 @@
           "titulo": "AGENTS.md",
           "sub": "O manual do funcionário",
           "texto": [
-            "Diz ao agente quem é você, as regras do projeto e o que tem na pasta. Claude Code e Codex leem o mesmo arquivo, entêo as regras valem para os dois.",
+            "Diz ao agente quem é você, as regras do projeto e o que tem na pasta. Claude Code e Codex leem o mesmo arquivo, então as regras valem para os dois.",
             "Comece com três regras suas. Na aula 7 ele cresce e ganha regras que dá para conferir."
           ],
           "exemplo": {"rot": "Regra", "texto": "Antes de terminar, diga o que mudou e como eu confiro."}
@@ -95,7 +95,7 @@
           "sub": "notepad e type",
           "texto": [
             "<code>notepad README.md</code> abre o arquivo no Bloco de Notas; Ctrl+S grava. <code>type README.md</code> mostra no cmd o que ficou gravado.",
-            "Acentos trocados no cmd, como êÂ§ no lugar de ê§, sêo sê³ a tela; o arquivo está certo."
+            "Acentos trocados no cmd, como êÂ§ no lugar de ê§, são sê³ a tela; o arquivo está certo."
           ],
           "exemplo": {"rot": "No Mac e no Linux", "texto": "nano README.md para editar, cat README.md para ver."}
         }
@@ -114,12 +114,12 @@
         {
           "rot": "README.md",
           "icone": "arquivo",
-          "conteudo": "# Meu primeiro agente\n\n## Propê³sito\n<o que este projeto produz, em uma frase>\n\n## Leia primeiro\n1. AGENTS.md\n2. ../config/decisoes.md\n3. ../config/memoria.md\n\n## Organizaê§êo\n- entradas: o que a IA lê\n- saidas: o que ela produz, para eu revisar\n\n## Como verificar\n<como alguém confere se o resultado está certo>\n\n## Estado atual\nA definir."
+          "conteudo": "# Meu primeiro agente\n\n## Propê³sito\n<o que este projeto produz, em uma frase>\n\n## Leia primeiro\n1. AGENTS.md\n2. ../config/decisoes.md\n3. ../config/memoria.md\n\n## Organizaê§ão\n- entradas: o que a IA lê\n- saidas: o que ela produz, para eu revisar\n\n## Como verificar\n<como alguém confere se o resultado está certo>\n\n## Estado atual\nA definir."
         },
         {
           "rot": "AGENTS.md",
           "icone": "arquivo",
-          "conteudo": "# Quem sou\n<seu nome, sua profissêo, para quem você trabalha>\n\n# Regras deste projeto\n- Escreva em português, frases curtas.\n- Trabalhe sê³ dentro desta pasta. Nêo apague arquivos sem perguntar.\n- Antes de terminar, diga o que mudou e como eu confiro.\n\n# O que tem aqui\n- entradas/: material que você pode ler\n- saidas/: onde você entrega os rascunhos"
+          "conteudo": "# Quem sou\n<seu nome, sua profissão, para quem você trabalha>\n\n# Regras deste projeto\n- Escreva em português, frases curtas.\n- Trabalhe sê³ dentro desta pasta. Não apague arquivos sem perguntar.\n- Antes de terminar, diga o que mudou e como eu confiro.\n\n# O que tem aqui\n- entradas/: material que você pode ler\n- saidas/: onde você entrega os rascunhos"
         },
         {
           "rot": "cmd Â· criar, editar e conferir",
@@ -136,7 +136,7 @@
           },
           {
             "rot": "Erros comuns",
-            "html": "<ul><li><b>Arquivo vira AGENTS.md.txt</b>: no Bloco de Notas, em Tipo, escolha \"Todos os arquivos\", ou crie pelo <code>notepad AGENTS.md</code> no cmd.</li><li><b>Tudo na pasta Documentos</b>: o agente lê provas, contratos e notas que nêo têm a ver com a tarefa.</li><li><b>Preferência repetida em cada projeto</b>: ela mora uma vez sê³, em config.</li></ul>"
+            "html": "<ul><li><b>Arquivo vira AGENTS.md.txt</b>: no Bloco de Notas, em Tipo, escolha \"Todos os arquivos\", ou crie pelo <code>notepad AGENTS.md</code> no cmd.</li><li><b>Tudo na pasta Documentos</b>: o agente lê provas, contratos e notas que não têm a ver com a tarefa.</li><li><b>Preferência repetida em cada projeto</b>: ela mora uma vez sê³, em config.</li></ul>"
           }
         ]
       }
@@ -145,12 +145,12 @@
       "tipo": "simterm",
       "titulo": "Ensaie: montar a árvore",
       "sub": "Crie as pastas e confira, como no seu computador.",
-      "janela": "Prompt de Comando Â· simulaê§êo",
+      "janela": "Prompt de Comando Â· simulaê§ão",
       "sistema": "windows",
       "inicio": "C:\\Users\\ana\\projetos",
       "sufixo": ">",
       "missoes": [
-        {"pede": "Crie a pasta <code>config</code> aqui em projetos.", "aceita": ["mkdir config", "md config"], "saida": "", "explica": "config fica ao lado dos projetos, nêo dentro de um deles."},
+        {"pede": "Crie a pasta <code>config</code> aqui em projetos.", "aceita": ["mkdir config", "md config"], "saida": "", "explica": "config fica ao lado dos projetos, não dentro de um deles."},
         {"pede": "Entre em <code>meu-primeiro-agente</code>.", "aceita": ["cd meu-primeiro-agente"], "saida": "", "vai": "C:\\Users\\ana\\projetos\\meu-primeiro-agente", "explica": "O caminho antes do &gt; mostra que você está no projeto."},
         {"pede": "Crie a pasta <code>entradas</code>.", "aceita": ["mkdir entradas", "md entradas"], "saida": "", "explica": "Entradas: o que a IA lê."},
         {"pede": "Crie a pasta <code>saidas</code> (sem acento).", "aceita": ["mkdir saidas", "md saidas"], "saida": "", "explica": "Saê­das: o que ela produz, para você revisar."},
@@ -159,7 +159,7 @@
         {"pede": "Mostre o AGENTS.md no terminal.", "aceita": ["type AGENTS.md", "type agents.md"], "saida": "# Quem sou\nAna, consultora de RH\n\n# Regras deste projeto\n- Escreva em português, frases curtas.\nâ¦", "explica": "<code>type</code> mostra o que ficou gravado. ê a sua conferência depois de editar."}
       ],
       "fim": "êrvore montada no ensaio. Agora no seu computador: a prática abaixo.",
-      "legenda": "Simulaê§êo: Ana é um exemplo. No cmd, letras maiêºsculas e minêºsculas no nome do arquivo dêo no mesmo."
+      "legenda": "Simulaê§ão: Ana é um exemplo. No cmd, letras maiêºsculas e minêºsculas no nome do arquivo dão no mesmo."
     },
     {
       "tipo": "pratica",
@@ -171,7 +171,7 @@
           "titulo": "E5 Â· A árvore e o README",
           "min": "15 min",
           "texto": "Desenhe a árvore no papel, crie config, entradas e saidas pelo cmd e escreva o README com as cinco seê§êµes.",
-          "pronto": "<code>dir /b</code> mostra entradas, saidas e README.md, e cada seê§êo do README tem informaê§êo real ou \"a definir\"."
+          "pronto": "<code>dir /b</code> mostra entradas, saidas e README.md, e cada seê§ão do README tem informaê§ão real ou \"a definir\"."
         },
         {
           "id": "e2",
@@ -185,7 +185,7 @@
     {
       "tipo": "quiz",
       "titulo": "Teste o que aprendeu",
-      "sub": "A explicaê§êo aparece depois da sua resposta.",
+      "sub": "A explicaê§ão aparece depois da sua resposta.",
       "perguntas": [
         {
           "p": "Você quer guardar \"prefiro relatê³rios curtos, com as pendências no fim\". Onde mora essa nota?",
@@ -196,7 +196,7 @@
         },
         {
           "p": "Qual é a diferenê§a entre README.md e AGENTS.md?",
-          "opcoes": ["O README é sê³ para o Codex.", "Nenhuma, sêo cê³pias.", "O AGENTS.md guarda as senhas.", "O README é para pessoas; o AGENTS.md dá regras de trabalho ao agente."],
+          "opcoes": ["O README é sê³ para o Codex.", "Nenhuma, são cê³pias.", "O AGENTS.md guarda as senhas.", "O README é para pessoas; o AGENTS.md dá regras de trabalho ao agente."],
           "certa": 3,
           "explica": "Cada um tem um leitor. O README explica o projeto a quem chega; o AGENTS.md diz ao agente como trabalhar ali.",
           "cert": true,

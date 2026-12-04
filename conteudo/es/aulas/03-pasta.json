@@ -132,14 +132,14 @@
           ],
           "exemplo": {
             "rot": "En el archivo",
-            "texto": "# Feira de ciências  ## Materiais  - algodêo e um copo"
+            "texto": "# Feira de ciências  ## Materiais  - algodão e um copo"
           }
         },
         {
           "titulo": "README",
           "sub": "Para quien llega después",
           "texto": [
-            "Dice para qué sirve el proyecto y cê³mo comprobar el resultado. Cinco secciones: Propê³sito, Leia primeiro, Organizaê§êo, Como verificar y Estado atual.",
+            "Dice para qué sirve el proyecto y cê³mo comprobar el resultado. Cinco secciones: Propê³sito, Leia primeiro, Organizaê§ão, Como verificar y Estado atual.",
             "Â¿Aêºn no sabes un campo? Escribe \"a definir\". Un campo honesto abierto vale más que un texto de plantilla que nadie revisê³."
           ],
           "exemplo": {
