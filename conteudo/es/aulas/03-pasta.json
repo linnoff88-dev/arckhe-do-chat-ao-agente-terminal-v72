@@ -140,7 +140,7 @@
           "sub": "Para quien llega después",
           "texto": [
             "Dice para qué sirve el proyecto y cê³mo comprobar el resultado. Cinco secciones: Propê³sito, Leia primeiro, Organizaê§ão, Como verificar y Estado atual.",
-            "Â¿Aêºn no sabes un campo? Escribe \"a definir\". Un campo honesto abierto vale más que un texto de plantilla que nadie revisê³."
+            "¿Aêºn no sabes un campo? Escribe \"a definir\". Un campo honesto abierto vale más que un texto de plantilla que nadie revisê³."
           ],
           "exemplo": {
             "rot": "Cê³mo verificar",
@@ -179,7 +179,7 @@
       "sub": "Crea las carpetas desde el cmd y pega las plantillas en el Bloc de notas. Cambia lo que esté entre < >.",
       "blocos": [
         {
-          "rot": "cmd Â· las carpetas",
+          "rot": "cmd · las carpetas",
           "icone": "pasta",
           "conteudo": "cd %USERPROFILE%\\projetos\nmkdir config\ncd meu-primeiro-agente\nmkdir entradas\nmkdir saidas\ndir /b"
         },
@@ -194,7 +194,7 @@
           "conteudo": "# Quién soy\n<tu nombre, tu profesiê³n, para quién trabajas>\n\n# Reglas de este proyecto\n- Escribe en espaê±ol, frases cortas.\n- Trabaja solo dentro de esta carpeta. No borres archivos sin preguntar.\n- Antes de terminar, dime qué cambiê³ y cê³mo lo reviso.\n\n# Qué hay aquê­\n- entradas/: material que puedes leer\n- saidas/: donde entregas los borradores"
         },
         {
-          "rot": "cmd Â· crear, editar y comprobar",
+          "rot": "cmd · crear, editar y comprobar",
           "icone": "terminal",
           "conteudo": "notepad README.md\nnotepad AGENTS.md\ntype AGENTS.md"
         }
@@ -217,7 +217,7 @@
       "tipo": "simterm",
       "titulo": "Ensaya: armar el árbol",
       "sub": "Crea las carpetas y comprueba, como en tu computadora.",
-      "janela": "Sê­mbolo del sistema Â· simulaciê³n",
+      "janela": "Sê­mbolo del sistema · simulaciê³n",
       "sistema": "windows",
       "inicio": "C:\\Users\\ana\\projetos",
       "sufixo": ">",
@@ -295,14 +295,14 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "E5 Â· El árbol y el README",
+          "titulo": "E5 · El árbol y el README",
           "min": "15 min",
           "texto": "Dibuja el árbol en papel, crea config, entradas y saidas desde el cmd y escribe el README con las cinco secciones.",
           "pronto": "<code>dir /b</code> muestra entradas, saidas y README.md, y cada secciê³n del README tiene informaciê³n real o \"por definir\"."
         },
         {
           "id": "e2",
-          "titulo": "E6 Â· El manual del empleado",
+          "titulo": "E6 · El manual del empleado",
           "min": "15 min",
           "texto": "Crea el AGENTS.md con quién eres, las reglas del proyecto y lo que hay en la carpeta.",
           "pronto": "<code>type AGENTS.md</code> muestra al menos tres reglas tuyas, escritas por ti."
@@ -315,7 +315,7 @@
       "sub": "La explicaciê³n aparece después de tu respuesta.",
       "perguntas": [
         {
-          "p": "Quieres guardar \"prefiero informes cortos, con los pendientes al final\". Â¿Dê³nde vive esa nota?",
+          "p": "Quieres guardar \"prefiero informes cortos, con los pendientes al final\". ¿Dê³nde vive esa nota?",
           "opcoes": [
             "En la carpeta config, fuera de los proyectos.",
             "En el README de cada proyecto.",
@@ -327,7 +327,7 @@
           "ref": "diagrama"
         },
         {
-          "p": "Â¿Cuál es la diferencia entre README.md y AGENTS.md?",
+          "p": "¿Cuál es la diferencia entre README.md y AGENTS.md?",
           "opcoes": [
             "El README es solo para Codex.",
             "Ninguna, son copias.",
@@ -340,7 +340,7 @@
           "ref": "passos"
         },
         {
-          "p": "Pediste un resumen de la feria de ciencias y apareciê³ una nota de calificaciones en medio. Â¿Cuál es la causa probable?",
+          "p": "Pediste un resumen de la feria de ciencias y apareciê³ una nota de calificaciones en medio. ¿Cuál es la causa probable?",
           "opcoes": [
             "Faltê³ internet.",
             "La carpeta mezclaba temas y las calificaciones estaban ahê­ mismo.",

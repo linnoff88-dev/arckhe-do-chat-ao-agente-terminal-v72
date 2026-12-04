@@ -107,7 +107,7 @@
       "sub": "Crie as pastas pelo cmd e cole os modelos no Bloco de Notas. Troque o que estiver entre < >.",
       "blocos": [
         {
-          "rot": "cmd Â· as pastas",
+          "rot": "cmd · as pastas",
           "icone": "pasta",
           "conteudo": "cd %USERPROFILE%\\projetos\nmkdir config\ncd meu-primeiro-agente\nmkdir entradas\nmkdir saidas\ndir /b"
         },
@@ -122,7 +122,7 @@
           "conteudo": "# Quem sou\n<seu nome, sua profissão, para quem você trabalha>\n\n# Regras deste projeto\n- Escreva em português, frases curtas.\n- Trabalhe sê³ dentro desta pasta. Não apague arquivos sem perguntar.\n- Antes de terminar, diga o que mudou e como eu confiro.\n\n# O que tem aqui\n- entradas/: material que você pode ler\n- saidas/: onde você entrega os rascunhos"
         },
         {
-          "rot": "cmd Â· criar, editar e conferir",
+          "rot": "cmd · criar, editar e conferir",
           "icone": "terminal",
           "conteudo": "notepad README.md\nnotepad AGENTS.md\ntype AGENTS.md"
         }
@@ -145,7 +145,7 @@
       "tipo": "simterm",
       "titulo": "Ensaie: montar a árvore",
       "sub": "Crie as pastas e confira, como no seu computador.",
-      "janela": "Prompt de Comando Â· simulaê§ão",
+      "janela": "Prompt de Comando · simulaê§ão",
       "sistema": "windows",
       "inicio": "C:\\Users\\ana\\projetos",
       "sufixo": ">",
@@ -168,14 +168,14 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "E5 Â· A árvore e o README",
+          "titulo": "E5 · A árvore e o README",
           "min": "15 min",
           "texto": "Desenhe a árvore no papel, crie config, entradas e saidas pelo cmd e escreva o README com as cinco seê§êµes.",
           "pronto": "<code>dir /b</code> mostra entradas, saidas e README.md, e cada seê§ão do README tem informaê§ão real ou \"a definir\"."
         },
         {
           "id": "e2",
-          "titulo": "E6 Â· O manual do funcionário",
+          "titulo": "E6 · O manual do funcionário",
           "min": "15 min",
           "texto": "Crie o AGENTS.md com quem você é, as regras do projeto e o que tem na pasta.",
           "pronto": "<code>type AGENTS.md</code> mostra pelo menos três regras suas, escritas por você."

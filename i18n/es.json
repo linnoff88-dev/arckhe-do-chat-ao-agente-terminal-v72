@@ -499,7 +499,7 @@
  "Editar e conferir": "Editar y comprobar",
  "notepad e type": "notepad y type",
  "<code>notepad README.md</code> abre o arquivo no Bloco de Notas; Ctrl+S grava. <code>type README.md</code> mostra no cmd o que ficou gravado.": "<code>notepad README.md</code> abre el archivo en el Bloc de notas; Ctrl+S lo guarda. <code>type README.md</code> muestra en el cmd lo que quedó guardado.",
- "Acentos trocados no cmd, como Ã§ no lugar de ç, são só a tela; o arquivo está certo.": "Los acentos cambiados en el cmd, como Ã§ en lugar de ç, son solo la pantalla; el archivo está bien.",
+ "Acentos trocados no cmd, como ç no lugar de ç, são só a tela; o arquivo está certo.": "Los acentos cambiados en el cmd, como ç en lugar de ç, son solo la pantalla; el archivo está bien.",
  "No Mac e no Linux": "En Mac y en Linux",
  "nano README.md para editar, cat README.md para ver.": "nano README.md para editar, cat README.md para ver.",
  "A árvore e os dois arquivos": "El árbol y los dos archivos",

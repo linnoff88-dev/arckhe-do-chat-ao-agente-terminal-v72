@@ -179,7 +179,7 @@
       "sub": "Create the folders in cmd and paste the templates into Notepad. Replace whatever is between < >.",
       "blocos": [
         {
-          "rot": "cmd Â· the folders",
+          "rot": "cmd · the folders",
           "icone": "pasta",
           "conteudo": "cd %USERPROFILE%\\projetos\nmkdir config\ncd meu-primeiro-agente\nmkdir entradas\nmkdir saidas\ndir /b"
         },
@@ -194,7 +194,7 @@
           "conteudo": "# Who I am\n<your name, your profession, who you work for>\n\n# Rules for this project\n- Write in English, short sentences.\n- Work only inside this folder. Do not delete files without asking.\n- Before you finish, tell me what changed and how I can check it.\n\n# What is here\n- entradas/: material you can read\n- saidas/: where you deliver the drafts"
         },
         {
-          "rot": "cmd Â· create, edit and check",
+          "rot": "cmd · create, edit and check",
           "icone": "terminal",
           "conteudo": "notepad README.md\nnotepad AGENTS.md\ntype AGENTS.md"
         }
@@ -217,7 +217,7 @@
       "tipo": "simterm",
       "titulo": "Rehearse: build the tree",
       "sub": "Create the folders and check, just like on your computer.",
-      "janela": "Command Prompt Â· simulation",
+      "janela": "Command Prompt · simulation",
       "sistema": "windows",
       "inicio": "C:\\Users\\ana\\projetos",
       "sufixo": ">",
@@ -295,14 +295,14 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "E5 Â· The tree and the README",
+          "titulo": "E5 · The tree and the README",
           "min": "15 min",
           "texto": "Draw the tree on paper, create config, entradas and saidas from the cmd, and write the README with the five sections.",
           "pronto": "<code>dir /b</code> shows entradas, saidas and README.md, and each README section has real information or \"to be defined\"."
         },
         {
           "id": "e2",
-          "titulo": "E6 Â· The employee manual",
+          "titulo": "E6 · The employee manual",
           "min": "15 min",
           "texto": "Create AGENTS.md with who you are, the project rules and what is in the folder.",
           "pronto": "<code>type AGENTS.md</code> shows at least three rules of yours, written by you."
