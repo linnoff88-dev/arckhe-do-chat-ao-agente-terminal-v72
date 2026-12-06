@@ -33,7 +33,7 @@ node ~/.claude/skills/formato-curso-v72/scripts/conferir-tela.cjs .
 
 Fontes do conteúdo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/), [OSWork Quick](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/), [exercícios do degrau 1](https://github.com/linnoff88-dev/arckhe-jornada-agentes//blob/main/exercicios/01-oswork.md) e a [área OSWork](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/). Vídeos já publicados: série jornada-agentes (`video-v2.0.0`) e [OSWork comando por comando](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/).
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/)
 
 ## Mais no ARCKHÉ AI
 
