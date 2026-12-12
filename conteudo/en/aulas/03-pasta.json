@@ -6,7 +6,7 @@
   "menu": "Folder",
   "minutos": 16,
   "lead": "When everything sits in a single folder, the AI reads material that has nothing to do with your request and you don't know where each sentence came from. One folder per subject, with one file for people and another for the agent, fixes this before the first request.",
-  "objetivo": "set up the projetos/config tree and the project folder with entradas, saê­das, README.md and AGENTS.md in Markdown.",
+  "objetivo": "set up the projetos/config tree and the project folder with entradas, saídas, README.md and AGENTS.md in Markdown.",
   "hero_alt": "Open steel filing cabinet with labeled hanging folders and a notebook in the background.",
   "competencias": [
     "estruturar-pasta-agente",
@@ -91,7 +91,7 @@
               "t": "entradas / saidas"
             }
           ],
-          "detalhe": "Entradas is what the AI reads; saê­das is what it produces, for you to review. Kept apart, you can check one against the other. Don't mix in material from another client or another class here.",
+          "detalhe": "Entradas is what the AI reads; saídas is what it produces, for you to review. Kept apart, you can check one against the other. Don't mix in material from another client or another class here.",
           "forte": true
         },
         {
@@ -139,7 +139,7 @@
           "titulo": "README",
           "sub": "For whoever arrives later",
           "texto": [
-            "It says what the project is for and how to check the result. Five sections: Propê³sito, Leia primeiro, Organizaê§ão, Como verificar and Estado atual.",
+            "It says what the project is for and how to check the result. Five sections: Propósito, Leia primeiro, Organização, Como verificar and Estado atual.",
             "Don't know a field yet? Write \"a definir\". An honest open field is worth more than template text nobody checked."
           ],
           "exemplo": {
@@ -164,7 +164,7 @@
           "sub": "notepad and type",
           "texto": [
             "<code>notepad README.md</code> opens the file in Notepad; Ctrl+S saves it. <code>type README.md</code> shows in cmd what was saved.",
-            "Swapped accents in cmd, like êÂ§ in place of ê§, are only the screen; the file is fine."
+            "Swapped accents in cmd, like Ã§ in place of ç, are only the screen; the file is fine."
           ],
           "exemplo": {
             "rot": "On Mac and Linux",
@@ -204,7 +204,7 @@
         "abas": [
           {
             "rot": "The finished tree",
-            "html": "<pre>C:\\Users\\ana\\projetos\nââ config\nââ meu-primeiro-agente\n   ââ AGENTS.md\n   ââ README.md\n   ââ entradas\n   ââ saidas</pre><p>Notepad asks if you want to create the new file: answer Yes. Save with Ctrl+S and close.</p>"
+            "html": "<pre>C:\\Users\\ana\\projetos\n├─ config\n└─ meu-primeiro-agente\n   ├─ AGENTS.md\n   ├─ README.md\n   ├─ entradas\n   └─ saidas</pre><p>Notepad asks if you want to create the new file: answer Yes. Save with Ctrl+S and close.</p>"
           },
           {
             "rot": "Common mistakes",
@@ -256,7 +256,7 @@
             "md saidas"
           ],
           "saida": "",
-          "explica": "Saê­das: what it produces, for you to review."
+          "explica": "Saídas: what it produces, for you to review."
         },
         {
           "pede": "Open AGENTS.md in Notepad.",
@@ -281,7 +281,7 @@
             "type AGENTS.md",
             "type agents.md"
           ],
-          "saida": "# Who I am\nAna, HR consultant\n\n# Rules for this project\n- Write in English, short sentences.\nâ¦",
+          "saida": "# Who I am\nAna, HR consultant\n\n# Rules for this project\n- Write in English, short sentences.\n…",
           "explica": "<code>type</code> shows what was saved. It is your check after editing."
         }
       ],
@@ -359,7 +359,7 @@
       "links": [
         {
           "t": "OSWork v6.2: folders, Markdown and secrets (module 4)",
-          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
+          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/oswork-v62/",
           "icone": "lista"
         },
         {
