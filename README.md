@@ -1,12 +1,12 @@
-[![arckhe-do-chat-ao-agente-terminal-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/)
+[![arckhe-do-chat-ao-agente-terminal-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/)
 
 # Do chat para o terminal — curso (ARCKHÉ AI Learning v7.2)
 
-Curso completo do **degrau 1** da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/): do terminal vazio ao agente (Claude Code ou Codex) trabalhando numa pasta sua, com AGENTS.md, segredos fora do texto, Git para desfazer, página no GitHub Pages e o mesmo projeto numa VPS.
+Curso completo do **degrau 1** da formação [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/): do terminal vazio ao agente (Claude Code ou Codex) trabalhando numa pasta sua, com AGENTS.md, segredos fora do texto, Git para desfazer, página no GitHub Pages e o mesmo projeto numa VPS.
 
-**Abrir o curso:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/
+**Abrir o curso:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/
 
-**English:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/en/ · **Español:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/es/
+**English:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/en/ · **Español:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/es/
 
 | Aula | O que você sai fazendo |
 |---|---|
@@ -31,12 +31,12 @@ node ~/.claude/skills/formato-curso-v72/scripts/conferir-tela.cjs .
 
 `conteudo/pt/` (JSON) → `gerar.py` → `index.html` e `aulas/<slug>/index.html`. HTML estático, sem build e sem backend; o progresso fica só no navegador de quem estuda.
 
-Fontes do conteúdo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/), [OSWork Quick](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/), [exercícios do degrau 1](https://github.com/linnoff88-dev/arckhe-jornada-agentes//blob/main/exercicios/01-oswork.md) e a [área OSWork](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/). Vídeos já publicados: série jornada-agentes (`video-v2.0.0`) e [OSWork comando por comando](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/).
+Fontes do conteúdo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/), [OSWork Quick](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/), [exercícios do degrau 1](https://github.com/linnoff88-dev/arckhe-jornada-agentes//blob/main/exercicios/01-oswork.md) e a [área OSWork](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/). Vídeos já publicados: série jornada-agentes (`video-v2.0.0`) e [OSWork comando por comando](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/).
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/)
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-terminal-v72/guia/)
